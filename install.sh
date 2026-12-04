@@ -11,7 +11,7 @@ CONFIG="${XDG_CONFIG_HOME:-$HOME/.config}"
 BINDIR="$HOME/.local/bin"
 STAMP=$(date +%Y%m%d-%H%M%S)
 
-for name in waybar mako mango foot rofi; do
+for name in waybar mako mango foot rofi wezterm; do
   src="$REPO/$name"
   dest="$CONFIG/$name"
 
