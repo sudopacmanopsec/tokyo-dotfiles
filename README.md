@@ -1,6 +1,6 @@
 # tokyo-dotfiles
 
-mangowm / sway + Tokyo Night. Waybar, Swaybar mako, rofi, foot, wezterm. this is a personal repo, use if you wish, but it might be broken for you lol. btw the apps on waybar are active apps, not pinned, click on them and go to them!, also read the files and see what they do, SUPER+scroll allows you to change your workspaces
+mangowm / sway + Tokyo Night. Waybar, Swaybar mako, rofi, foot, wezterm. this is a personal repo, use if you wish, but it might be broken for you lol. btw the apps on waybar are active apps, not pinned, click on them and go to them!, also read the files and see what they do!
 
 ## (Mango)
 
