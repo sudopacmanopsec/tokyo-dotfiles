@@ -26,8 +26,7 @@ mako:
 ![Mako](screenshots/mako.png)
 
 rofi:
-<img src="screenshots/Rofi.png" alt="rofi" height="300">
-
+![rofi](screenshots/rofi.png)
 
 
 ## What's in here
