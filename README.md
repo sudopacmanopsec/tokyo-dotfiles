@@ -4,22 +4,25 @@ mangowm + Tokyo Night. Waybar, mako, rofi, and foot, this is a personal repo, us
 
 ## (Mango)
 
-# waybar
+#waybar
 ![waybar](screenshots/bar.png)
 
-# mango with foot
+#mango with foot
 ![full](screenshots/full.png)
 
 ## (Sway)
 # sway with foot
-
-# swaybar
+![full](screenshots/sway.png)
+#swaybar
 ![full](screenshots/swaybar.png)
 
 
 ## Global pics
+#mako
+
 ![Mako](screenshots/mako.png)
 
+#rofi
 <img src="screenshots/Rofi.png" alt="rofi" height="300">
 
 
