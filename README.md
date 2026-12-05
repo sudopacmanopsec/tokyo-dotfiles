@@ -30,12 +30,13 @@ rofi:
 
 ## What's in here
 
-| Dir      | App                                   |
+| Dir      | location                              |
 | -------- | ------------------------------------- |
 | `waybar/`| status bar                            |
 | `mako/`  | notifications                         |
 | `mango/` | mangowm (`config.conf`, binds, autostart) |
 | `foot/`  | terminal (`foot.ini`)                 |
+| `wezterm/`| terminal (`wezterm.lua`)             |
 | `rofi/`  | launcher (`styles.rasi`, scripts)     |
 
 double click left whats played on waybar for repeat, right click for next, middle click for previous, left click for pause, SUPER+scroll can change workspaces, ALT+\ allows for floating windows, etc. look into code for more info!
