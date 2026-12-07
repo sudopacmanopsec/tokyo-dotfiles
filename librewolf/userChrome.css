@@ -1,0 +1,28 @@
+/* Nuke all UI border-radius variables and properties */
+:root, * {
+  --toolbarbutton-border-radius: 0px !important;
+  --tab-border-radius: 0px !important;
+  --arrowpanel-border-radius: 0px !important;
+  --panel-border-radius: 0px !important;
+  --urlbar-icon-border-radius: 0px !important;
+  --button-border-radius: 0px !important;
+  --input-border-radius: 0px !important;
+  --focus-outline-border-radius: 0px !important;
+  border-radius: 0px !important;
+}
+
+/* Force square edges on menus, tooltips, and popups */
+menupopup,
+panel,
+tooltip,
+#urlbar-background,
+#searchbar,
+.tab-background,
+.tab-content,
+.urlbarView-row-inner,
+toolbarbutton,
+button,
+input {
+  border-radius: 0px !important;
+}
+

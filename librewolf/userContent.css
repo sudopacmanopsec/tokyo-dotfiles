@@ -1,0 +1,9 @@
+/* Force square corners on all websites and internal about: pages */
+*, *::before, *::after {
+  border-radius: 0px !important;
+  border-top-left-radius: 0px !important;
+  border-top-right-radius: 0px !important;
+  border-bottom-left-radius: 0px !important;
+  border-bottom-right-radius: 0px !important;
+}
+
