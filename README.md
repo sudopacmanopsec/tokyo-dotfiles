@@ -7,11 +7,11 @@ mangowm / sway + Tokyo Night. Waybar, Swaybar mako, rofi, foot, wezterm. this is
 waybar
 ![waybar](screenshots/bar.png)
 
-mango with foot
+mangowm with terminal
 ![full](screenshots/full.png)
 
 ## (Sway)
-sway with foot:
+sway with terminal:
 
 ![full](screenshots/sway.png)
 
@@ -28,7 +28,7 @@ mako:
 rofi:
 <img src="screenshots/rofi.png" alt="rofi" height="300">
 
-## What's in here
+## What's in this repo
 
 | Dir      | location                              |
 | -------- | ------------------------------------- |
