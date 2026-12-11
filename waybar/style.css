@@ -37,7 +37,6 @@ window#waybar {
 #custom-tux,
 #custom-music,
 #tray,
-#idle_inhibitor,
 #cpu,
 #memory,
 #temperature,
@@ -112,8 +111,6 @@ window#waybar {
 
 /* No app behind them: muted white */
 #tray                     { color: @dimwhite; }
-#idle_inhibitor           { color: @dimwhite; }
-#idle_inhibitor.activated { color: @green; }
 
 /* Modules that open an app */
 #cpu          { color: @cyan; }

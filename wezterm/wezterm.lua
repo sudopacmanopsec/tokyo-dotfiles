@@ -2,7 +2,6 @@ local wezterm = require("wezterm")
 local config = wezterm.config_builder()
 
 -- Shell & Term
-config.default_prog = { "/usr/bin/zsh" }
 config.term = "xterm-256color"
 
 -- Font & Padding

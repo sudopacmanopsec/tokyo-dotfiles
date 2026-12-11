@@ -21,7 +21,6 @@
   "modules-center": [],
   "modules-right": [
     "tray",
-    "idle_inhibitor",
     "cpu",
     "memory",
     "temperature",
@@ -38,7 +37,7 @@
     "ignore-list": []
   },
   "custom/tux": {
-    "format": "",
+    "format": "",
     "tooltip": false,
     "on-click": "rofi -show drun",
     "on-click-right": "foot"
@@ -53,15 +52,6 @@
     "on-click-middle": "playerctl previous",
     "on-click-right": "playerctl next",
     "on-double-click": "~/.config/waybar/scripts/music-click.sh double"
-  },
-  "idle_inhibitor": {
-    "format": "{icon}",
-    "format-icons": {
-      "activated": "",
-      "deactivated": ""
-    },
-    "tooltip-format-activated": "Idle inhibited",
-    "tooltip-format-deactivated": "Idle allowed"
   },
   "cpu": {
     "format": " {usage}%",
