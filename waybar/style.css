@@ -52,17 +52,16 @@ window#waybar {
 
 /* Tux (click: rofi, right-click: foot) */
 #custom-tux {
-  color: @white;
+  color: @blue;
   font-size: 14px;
   min-width: 18px;
   border-bottom-color: @blue;
 }
 
-/* Mango tags: empty = muted, has windows = grey underline, current = white + blue underline */
+/* Mango tags: 1px border all around when inactive, thick blue bottom when active */
 .tag {
   background-color: @surface;
   border: 1px solid @border;
-  border-bottom: 2px solid @surface;
   margin: 3px 1px;
   padding: 0 10px;
   min-width: 10px;
@@ -140,10 +139,11 @@ tooltip label {
 }
 
 /* all tags in one pill (colours and underlines come from the script) */
+/* Single outer pill with equal 1px top/bottom/side borders */
+/* If using the single #custom-tags pill: */
 #custom-tags {
   background-color: @surface;
   border: 1px solid @border;
-  border-bottom: 2px solid @muted;
   margin: 3px 2px;
   padding: 0 2px;
 }
